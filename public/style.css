@@ -1,0 +1,227 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #332e2c;
+  background-color: #f5f2ef;
+}
+
+
+.topo-navegacao {
+  background-color: #3b322f;
+  padding: 12px 24px;
+}
+
+.menu-nav {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.menu-nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.95rem;
+  padding: 6px 10px;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+.menu-nav a:hover,
+.menu-nav a[aria-current="page"] {
+  background-color: #e8d8d0;
+  color: #2b2421;
+}
+
+
+.cv-container {
+  max-width: 980px;
+  margin: 28px auto;
+  background-color: #ffffff;
+  display: flex;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.coluna-lateral {
+  width: 34%;
+  background-color: #faf7f5;
+  padding: 28px 24px;
+  border-right: 1px solid #eadfd9;
+}
+
+.coluna-principal {
+  width: 66%;
+  padding: 0 32px 32px 32px;
+}
+
+/* Foto / Avatar */
+.foto-perfil {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.foto-perfil img {
+  width: 100%;
+  max-width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border: 3px solid #e6d2c8;
+  display: block;
+  margin: 0 auto 8px auto;
+}
+
+.foto-perfil figcaption {
+  font-size: 0.8rem;
+  color: #7a6e68;
+}
+
+.resumo-curto {
+  font-size: 0.9rem;
+  color: #554c48;
+  border-left: 3px solid #d9b9ab;
+  padding-left: 12px;
+  margin-bottom: 24px;
+}
+
+/* Títulos e listas */
+section {
+  margin-top: 24px;
+}
+
+h2 {
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #2c2523;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #2c2523;
+  margin-bottom: 14px;
+}
+
+.lista-simples {
+  list-style: disc;
+  padding-left: 18px;
+}
+
+.lista-simples li {
+  margin-bottom: 6px;
+  font-size: 0.92rem;
+}
+
+
+.cabecalho-cv {
+  margin-top: 0;
+  background-color: #f3e4de;
+  margin-left: -32px;
+  margin-right: -32px;
+  padding: 32px;
+}
+
+.cabecalho-cv h1 {
+  font-size: 1.85rem;
+  letter-spacing: 1px;
+  color: #241e1c;
+}
+
+.cargo {
+  font-weight: bold;
+  color: #5e4c45;
+  margin-top: 4px;
+  margin-bottom: 16px;
+}
+
+.dados-contato {
+  font-style: normal;
+  font-size: 0.88rem;
+  color: #4f4440;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+}
+
+
+.item-cv {
+  margin-bottom: 18px;
+}
+
+.item-cabecalho {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.item-cabecalho h3 {
+  font-size: 1rem;
+  color: #221d1b;
+}
+
+.item-cabecalho time {
+  font-size: 0.85rem;
+  font-style: italic;
+  color: #6d5f59;
+  white-space: nowrap;
+}
+
+.instituicao {
+  font-size: 0.9rem;
+  color: #6d5f59;
+  margin-bottom: 6px;
+}
+
+/* Tabela */
+.tabela-cv {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.tabela-cv th,
+.tabela-cv td {
+  border: 1px solid #dfd3cd;
+  padding: 8px 10px;
+  text-align: left;
+}
+
+.tabela-cv th {
+  background-color: #f7ece7;
+  color: #2c2523;
+}
+
+/* Rodapé */
+.rodape-cv {
+  text-align: center;
+  padding: 18px;
+  font-size: 0.85rem;
+  color: #6d5f59;
+}
+
+/* Responsividade simples */
+@media (max-width: 768px) {
+  .cv-container {
+    flex-direction: column;
+    margin: 12px;
+  }
+
+  .coluna-lateral,
+  .coluna-principal {
+    width: 100%;
+  }
+
+  .coluna-lateral {
+    border-right: none;
+    border-bottom: 1px solid #eadfd9;
+  }
+
+  .item-cabecalho {
+    flex-direction: column;
+  }
+}

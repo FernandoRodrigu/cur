@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Curriculum Vitae - Página Web em HTML e CSS">
+  <title>Currículo — Nome Sobrenome</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo-navegacao">
+    <nav aria-label="Menu principal">
+      <ul class="menu-nav">
+        <li><a href="index.html" aria-current="page">Currículo</a></li>
+        <li><a href="projetos.html">Projetos (Em breve)</a></li>
+        <li><a href="contato.html">Contato (Em breve)</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="cv-container">
+    <aside class="coluna-lateral">
+      <figure class="foto-perfil">
+        <img src="image.png" alt="Foto ou avatar do candidato">
+        <figcaption>Foto de perfil</figcaption>
+      </figure>
+
+      <blockquote class="resumo-curto">
+        <p>
+          Em desenvolvimento profissional na área de tecnologia, com direcionamento para desenvolvimento web, gerenciamento de dados e solução estruturada de problemas.
+        </p>
+      </blockquote>
+
+      <section aria-labelledby="titulo-habilidades">
+        <h2 id="titulo-habilidades">Habilidades</h2>
+        <ul class="lista-simples">
+          <li>HTML5 e CSS3</li>
+          <li>Git e GitHub</li>
+          <li>Lógica de Programação</li>
+          <li>Trabalho em Equipe</li>
+          <li>Comunicação</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="titulo-idiomas">
+        <h2 id="titulo-idiomas">Idiomas</h2>
+        <ul class="lista-simples">
+          <li>Português — Nativo</li>
+          <li>Inglês — Intermediário</li>
+        </ul>
+      </section>
+    </aside>
+
+    <div class="coluna-principal">
+      <section class="cabecalho-cv" aria-labelledby="nome-candidato">
+        <h1 id="nome-candidato">Fernando Rodrigues Nascimento Fontes</h1>
+        <p class="cargo">Estagiário em Desenvolvimento Web</p>
+
+        <address class="dados-contato">
+          <span>Rua dos Anjos, 123 — Canoa, BH </span>
+          <span>email@exemplo.com</span>
+          <span>(31) 99999-9999</span>
+        </address>
+      </section>
+
+      <section aria-labelledby="titulo-experiencia">
+        <h2 id="titulo-experiencia">Sem Experiência Profissional</h2>
+
+        <article class="item-cv">
+          <div class="item-cabecalho">
+            <h3>Estagiário</h3>
+            <time datetime="2024-01">2027</time>
+          </div>
+          <p class="instituicao">empresa X | Rio de Janeiro - RJ</p>
+          <p>
+            Experiência em atividades operacionais e técnicas, elaboração de documentação de processos e suporte ao desenvolvimento de soluções estruturadas e organizadas.
+          </p>
+        </article>
+
+        <article class="item-cv">
+          <div class="item-cabecalho">
+            <h3>Estágio / Sem atividade anterior</h3>
+            <time datetime="2022-06">Jun 2022 — Dez 2023</time>
+          </div>
+          <p class="instituicao"> | </p>
+          <p>
+            Sem experiência profissional anterior, mas com interesse em aprender e desenvolver habilidades na área de tecnologia, especialmente em desenvolvimento web e gerenciamento de dados.
+        </article>
+      </section>
+
+      <section aria-labelledby="titulo-educacao">
+        <h2 id="titulo-educacao">Educação</h2>
+
+        <article class="item-cv">
+          <div class="item-cabecalho">
+            <h3>Curso de Graduação / Técnico</h3>
+            <time datetime="2024-02">Fev 2026 — Atual</time>
+          </div>
+          <p class="instituicao">PUC | Belo Horizonte - MG</p>
+        </article>
+      </section>
+
+      <section aria-labelledby="titulo-quadro-resumo">
+        <h2 id="titulo-quadro-resumo">Resumo de Disponibilidade e Formação</h2>
+        <table class="tabela-cv">
+          <thead>
+            <tr>
+              <th>Categoria</th>
+              <th>Detalhes</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Formação</td>
+              <td>Graduação / Curso em andamento</td>
+              <td>Ativo</td>
+            </tr>
+            <tr>
+              <td>Disponibilidade</td>
+              <td>Estágio / Jr / Projetos</td>
+              <td>Disponível</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </div>
+  </main>
+
+  <footer class="rodape-cv">
+    <p>&copy; 2026 — Fernando Rodrigues Nascimento Fontes. Desenvolvido com HTML e CSS.</p>
+  </footer>
+</body>
+</html>
